@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"Z:\\_Projects\\Phys\\Physics\\Source\\Physics\\Physics.Build.cs",
+		"Z:\\_Projects\\Phys\\Physics\\Source\\Physics.Target.cs",
+		"Z:\\_Projects\\Phys\\Physics\\Source\\PhysicsEditor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}

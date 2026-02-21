@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Physics",
+			"Path": "..\\Source\\Physics.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "PhysicsEditor",
+			"Path": "..\\Source\\PhysicsEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

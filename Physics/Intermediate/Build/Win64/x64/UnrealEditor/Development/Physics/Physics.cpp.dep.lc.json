@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "z:\\_projects\\phys\\physics\\source\\physics\\physics.cpp",
+        "ProvidedModule": "",
+        "PCH": "z:\\_projects\\phys\\physics\\intermediate\\build\\win64\\x64\\physicseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "z:\\_projects\\phys\\physics\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\physics\\definitions.physics.h",
+            "z:\\_projects\\phys\\physics\\source\\physics\\physics.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
